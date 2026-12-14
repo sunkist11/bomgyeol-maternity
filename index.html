@@ -206,6 +206,9 @@ footer .in{display:flex;justify-content:space-between;gap:4rem;flex-wrap:wrap}
 footer b{font-family:var(--ko-serif);font-size:2.2rem;color:#fff}
 footer .note{margin-top:4rem;font-size:1.2rem;opacity:.6}
 
+.staff-pill{position:fixed;left:2.4rem;bottom:2.4rem;z-index:55;background:rgba(43,34,36,.82);backdrop-filter:blur(10px);color:#fff;font-size:1.3rem;font-weight:600;padding:1rem 1.8rem;border-radius:10rem;box-shadow:0 1rem 3rem rgba(0,0,0,.18);transition:background .3s}
+.staff-pill:hover{background:var(--rose)}
+body.lock .staff-pill{display:none}
 /* 예약 모달 */
 .rsv{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center}
 .rsv.open{display:flex}
@@ -390,8 +393,9 @@ footer .note{margin-top:4rem;font-size:1.2rem;opacity:.6}
 
 <footer><div class="wrap in">
   <div><b>봄결여성병원</b><p style="margin-top:1.6rem">경기도 OO시 OO대로 000 · 대표번호 031-000-0000</p><p>평일 08:30–18:00 · 토요일 08:30–13:00 · 분만·응급 24시간</p></div>
-  <div style="text-align:right"><p>© Bomgyeol Women's Hospital</p><p class="note">본 페이지는 디자인 시안이며 병원명·수치·의료진 정보는 예시입니다.</p></div>
+  <div style="text-align:right"><p>© Bomgyeol Women's Hospital</p><p style="margin-top:1.6rem"><a href="admin/" style="border:1px solid rgba(255,255,255,.3);border-radius:10rem;padding:.8rem 1.8rem;color:#fff;display:inline-block">직원 전용 · NurseDesk 로그인 →</a></p><p class="note">본 페이지는 디자인 시안이며 병원명·수치·의료진 정보는 예시입니다.</p></div>
 </div></footer>
+<a class="staff-pill" href="admin/" title="간호사용 백오피스 데모">간호 백오피스 데모 →</a>
 
 <script>
 /* ================================================================
